@@ -77,6 +77,10 @@ Example of the AI reasoning correctly differentiating between denial types:
 
 Each claim gets a distinct, reason-appropriate recommendation rather than a generic response.
 
+![Pipeline Canvas](AI-powered-claims-aging-pipeline.png)
+
+![Digest Email](digest-email-screenshot.png)
+
 ## Data Source (Current Version)
 
 This version reads from a manually maintained Google Sheet, structured to match typical practice management system exports:
